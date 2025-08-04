@@ -1,0 +1,6 @@
+~ noparam
+~ tryval2
+ - x : 2
+ - y : 4
+~ delay
+ - seconds : 2
